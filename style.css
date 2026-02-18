@@ -1,0 +1,63 @@
+body{
+background:#0f172a;
+color:white;
+font-family:Segoe UI;
+text-align:center;
+padding-top:40px;
+}
+
+.box{
+background:#1e293b;
+padding:20px;
+margin:auto;
+width:320px;
+border-radius:15px;
+box-shadow:0 0 20px cyan;
+animation:fade .5s;
+}
+
+.hidden{display:none;}
+
+button{
+padding:10px 20px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+background:cyan;
+cursor:pointer;
+}
+
+input,select{
+padding:10px;
+margin:5px;
+border-radius:10px;
+border:none;
+}
+
+canvas{background:black;margin-top:10px;}
+
+#adminBtn{
+position:fixed;
+bottom:10px;
+right:10px;
+border-radius:50%;
+width:50px;
+height:50px;
+}
+
+.controls{
+margin-top:15px;
+}
+
+.controls button{
+font-size:20px;
+width:60px;
+height:60px;
+margin:5px;
+border-radius:15px;
+}
+
+@keyframes fade{
+from{opacity:0; transform:scale(.9)}
+to{opacity:1; transform:scale(1)}
+}
