@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>BranzSecret</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="adminBtn" onclick="openAdmin()">⚙</button>
+
+<div id="lock" class="box">
+<h2>Podaj hasło</h2>
+<input id="nameInput" placeholder="Podpowiedź: jak masz na imię">
+<button onclick="checkName()">Wejdź</button>
+</div>
+
+<div id="snakeScreen" class="hidden box">
+<h2>Zdobądź 4 punkty aby przejść dalej</h2>
+
+<canvas id="game" width="300" height="300"></canvas>
+
+<div class="controls">
+<button onclick="setDir(0,-1)">⬆</button>
+<div>
+<button onclick="setDir(-1,0)">⬅</button>
+<button onclick="setDir(1,0)">➡</button>
+</div>
+<button onclick="setDir(0,1)">⬇</button>
+</div>
+
+<button onclick="startGame()">START</button>
+<p id="score">Punkty: 0</p>
+</div>
+
+<div id="question" class="hidden box">
+<h2>Kiedy mam urodziny?</h2>
+<select id="day"></select>
+<select id="month"></select>
+<button onclick="checkDate()">Sprawdź</button>
+</div>
+
+<div id="win" class="hidden box">
+<h1>🎟 TALON 🎟</h1>
+<p>Zrób zrzut ekranu i wyślij token:</p>
+<h2 id="tokenText"></h2>
+</div>
+
+<div id="blocked" class="hidden box">
+<h1>APLIKACJA NIEDOSTĘPNA</h1>
+</div>
+
+<div id="adminPanel" class="hidden box">
+<h2>ADMIN PANEL</h2>
+<input id="adminPass" placeholder="Hasło admina">
+<button onclick="loginAdmin()">Zaloguj</button>
+
+<div id="adminInside" class="hidden">
+<h3>Dodaj token</h3>
+<input id="tokenInput">
+<button onclick="saveToken()">Zapisz</button>
+
+<h3>Zapisane tokeny</h3>
+<ul id="tokenList"></ul>
+</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
